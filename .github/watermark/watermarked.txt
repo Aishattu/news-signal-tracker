@@ -1,1 +1,1 @@
-385d2849aa0c6a85492cc0e3778f0d06b4cb0ea3dfe5ecf35cd331fc6db834a5  assets/sample-slack-post.png
+a184fc834b8d78f5892218f4b4ccb6e8a64778b9f2ad1c75332c8c07af06f512  assets/sample-slack-post.png
