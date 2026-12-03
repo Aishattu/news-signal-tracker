@@ -1,1 +1,1 @@
-b9030249e6439d9cb7176b6314df24b6805d38eca40b301f110212082a060361  assets/sample-slack-post.png
+385d2849aa0c6a85492cc0e3778f0d06b4cb0ea3dfe5ecf35cd331fc6db834a5  assets/sample-slack-post.png
